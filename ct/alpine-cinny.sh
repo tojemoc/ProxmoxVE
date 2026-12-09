@@ -30,10 +30,10 @@ function update_script() {
     exit
   fi
 
-  if check_for_gh_release "cinny" "cinnyapp/cinny"; then
+  if check_for_gh_release "cinny" "tojemoc/cinny"; then
     create_backup /opt/cinny/config.json
 
-    CLEAN_INSTALL=1 fetch_and_deploy_gh_release "cinny" "cinnyapp/cinny" "prebuild" "latest" "/opt/cinny" "cinny-*.tar.gz"
+    CLEAN_INSTALL=1 fetch_and_deploy_gh_release "cinny" "tojemoc/cinny" "prebuild" "latest" "/opt/cinny" "cinny-*.tar.gz"
 
     restore_backup
 
